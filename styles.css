@@ -33,3 +33,11 @@ h1{font-size:clamp(2.7rem,6vw,5.4rem);line-height:1.02}h2{font-size:clamp(2rem,3
 .work-standard{background:#1d3540}.standard-list p{border-color:rgba(255,255,255,.14)}.standard-list b{color:#d9b84f}.notice-band,.trade-home .notice-band{background:#d9b84f}.site-footer{background:#142832;border-top:0}.trade-site .site-footer{border-top:0}.page-hero,.trade-site .page-hero{background:linear-gradient(105deg,#182e39,#2d4851);border-bottom:0;padding-block:clamp(60px,7vw,96px)}.trade-site .page-hero .eyebrow,.trade-site .contact-copy .eyebrow,.trade-site .contact-form .eyebrow,.trade-site .map-title-row .eyebrow,.trade-site .map-copy .eyebrow{color:#b9d7d4}.section,.split-section,.contact-section{padding-block:clamp(54px,7vw,88px)}.split-section,.map-section,.map-section-real,.map-section-polished,.tesla-split,.tesla-process{background:#f8f8f4}.area-list span,.trust-row span,.check-list span{border-radius:7px}.areas{background:#1d3540}
 @media(max-width:900px){.site-header{grid-template-columns:1fr auto}.header-call{justify-self:end}.nav{grid-column:1/-1;display:flex;max-width:100%;overflow-x:auto;padding-bottom:3px}.nav a{white-space:nowrap}.hero{padding-top:60px}}
 @media(max-width:540px){h1,.trade-hero h1{font-size:2.65rem}.site-header{padding:10px 14px}.header-call{min-height:42px;padding:0 13px;width:auto}.nav{margin-inline:-14px;padding-inline:14px}.hero,.section,.split-section,.contact-section,.photo-placeholder{padding-left:18px;padding-right:18px}.button{width:100%}}
+
+/* Stronger professional type hierarchy. */
+body{font-weight:450;letter-spacing:-.006em}
+h1,h2,h3,.trade-hero h1,.trade-hero h2,.trade-site .page-hero h1,.work-standard h2,.job-ticket h2{font-weight:800;letter-spacing:-.045em}
+h1{line-height:.98}h2{line-height:1.08}h3{font-weight:750}
+.nav,.header-call,.button,.eyebrow,.brand strong,.trade-service-grid article span{font-weight:750}
+.hero-text,.section-heading p,.trade-services .section-heading p:last-child,.service-territory>p:not(.eyebrow){font-weight:500}
+.service-grid p,.trade-service-grid article p,.split-section p,.contact-copy p,.site-footer p{color:#526069}
