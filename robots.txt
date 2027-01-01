@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /crm/pricing
+Allow: /crm/request-service
+Allow: /crm/shannons-power-solutions-logo-transparent.png
+Disallow: /crm/
+
+Sitemap: https://www.shannonspowersolutions.com/sitemap.xml
