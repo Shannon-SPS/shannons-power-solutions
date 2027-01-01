@@ -50,3 +50,45 @@ h1{line-height:.98}h2{line-height:1.08}h3{font-weight:750}
 .site-footer .footer-social a{display:inline-flex;align-items:center;min-height:44px;padding:7px 13px;border:1px solid currentColor;border-radius:8px;text-decoration:none;font-weight:600;font-size:.9rem;}
 .site-footer .footer-social a:hover,.site-footer .footer-social a:focus-visible{text-decoration:underline;}
 @media(max-width:720px){.site-footer .footer-social{justify-content:flex-start;}}
+
+/* Solar removal & reinstallation: dedicated customer-facing service page. */
+.nav a{white-space:nowrap}
+@media(max-width:1370px){.site-header{grid-template-columns:1fr auto}.header-call{justify-self:end}.nav{grid-column:1/-1;display:flex;max-width:100%;overflow-x:auto;padding-bottom:3px}}
+.rr-callout-actions,.rr-final-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.rr-card-link{display:inline-block;color:#0a7285;font-weight:750;text-decoration:underline;text-underline-offset:4px}
+.rr-page .rr-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);align-items:center;gap:clamp(28px,5vw,72px);padding:clamp(40px,5.5vw,78px) clamp(18px,4vw,60px);background:linear-gradient(110deg,#182e39,#2d4851);color:#fff}
+.rr-page .rr-hero h1{font-size:clamp(2.75rem,4.9vw,5.2rem);line-height:1.02;margin-bottom:20px}
+.rr-page .rr-hero .eyebrow,.rr-page .rr-final .eyebrow{color:#b9d7d4}
+.rr-subtitle{font-size:clamp(1.28rem,2.1vw,1.9rem);font-weight:750;color:#e4c85e;margin-bottom:10px}
+.rr-page .rr-hero .hero-text{font-size:clamp(1.02rem,1.5vw,1.22rem)}
+.rr-outline{border:1px solid #b9d7d4;color:#fff;background:transparent;text-align:center}
+.rr-outline:hover{background:#f3f6f4;color:#182e39}
+.rr-hero-photo,.rr-work-photo{margin:0;overflow:hidden;border-radius:12px;background:#142832;box-shadow:0 20px 50px rgba(5,20,27,.28)}
+.rr-hero-photo img,.rr-work-photo img{display:block;width:100%;height:auto;object-fit:cover}
+.rr-hero-photo img{aspect-ratio:1.45;object-position:center}
+.rr-hero-photo figcaption,.rr-work-photo figcaption{padding:12px 16px;color:#fff;font-size:.86rem;font-weight:650}
+.rr-quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#142832;padding-inline:clamp(18px,4vw,52px);color:white}
+.rr-quick>div{padding:24px;border-left:1px solid rgba(255,255,255,.15)}
+.rr-quick strong,.rr-quick span{display:block}.rr-quick strong{font-size:.86rem;color:#b9d7d4;letter-spacing:.02em;margin-bottom:5px}
+.rr-quick span{font-weight:750}
+.rr-process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
+.rr-process-grid article{background:#fbfbf8;border:1px solid var(--line);border-radius:12px;padding:24px;box-shadow:var(--shadow)}
+.rr-process-grid b{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;background:#d9b84f;color:#142832;margin-bottom:18px}
+.rr-process-grid p{color:var(--muted);margin-bottom:0}
+.rr-partners{background:#e7eeeb;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.78fr);align-items:center;gap:clamp(24px,5vw,64px)}
+.rr-partner-copy p:not(.eyebrow){color:#526069;max-width:650px}
+.rr-partner-copy .eyebrow{color:#0a7285}.rr-checks{list-style:none;padding:0;margin:22px 0 26px;display:grid;gap:12px}
+.rr-checks li{padding-left:26px;position:relative}.rr-checks li:before{content:"✓";font-weight:800;color:#0a7285;position:absolute;left:0}
+.rr-small{font-size:.87rem;margin:14px 0 0}
+.rr-work-photo img{aspect-ratio:1.26;object-position:center 45%}
+.rr-faq-list{max-width:940px;display:grid;gap:12px;margin-top:25px}
+.rr-faq-list details{background:#fbfbf8;border:1px solid var(--line);border-radius:10px;padding:0 20px}
+.rr-faq-list summary{cursor:pointer;min-height:54px;font-weight:750;padding:16px 0}
+.rr-faq-list details p{color:#526069;margin:0 0 20px}
+.rr-faq-list a{color:#0a7285;font-weight:700;text-decoration:underline}
+.rr-final{background:#1d3540;color:white;padding:clamp(35px,5vw,58px) clamp(18px,4vw,52px);display:flex;align-items:center;justify-content:space-between;gap:24px}.rr-final h2{margin-bottom:8px}.rr-final p:last-child{margin-bottom:0}
+@media(max-width:980px){.rr-page .rr-hero,.rr-partners{grid-template-columns:1fr}.rr-process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.rr-hero-photo{max-width:800px}.rr-work-photo{max-width:640px}}
+@media(max-width:620px){.rr-page .rr-hero h1{font-size:clamp(2.5rem,9.5vw,3rem)}.rr-page .rr-hero .hero-actions{margin:22px 0}.rr-quick,.rr-process-grid{grid-template-columns:1fr}.rr-quick>div{padding:15px 8px;border-left:0;border-bottom:1px solid rgba(255,255,255,.15)}.rr-quick>div:last-child{border:0}.rr-final{flex-direction:column;align-items:stretch}.rr-callout-actions,.rr-final-actions{flex-direction:column;align-items:stretch}.rr-process-grid article{padding:20px}}
+
+/* Keep call button aligned with logo on compact headers. */
+@media(max-width:1370px){.site-header>.brand{grid-column:1;grid-row:1}.site-header>.header-call{grid-column:2;grid-row:1}.site-header>.nav{grid-column:1/-1;grid-row:2;min-width:0}.site-header{row-gap:7px}}
