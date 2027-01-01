@@ -92,3 +92,24 @@ h1{line-height:.98}h2{line-height:1.08}h3{font-weight:750}
 
 /* Keep call button aligned with logo on compact headers. */
 @media(max-width:1370px){.site-header>.brand{grid-column:1;grid-row:1}.site-header>.header-call{grid-column:2;grid-row:1}.site-header>.nav{grid-column:1/-1;grid-row:2;min-width:0}.site-header{row-gap:7px}}
+
+/* Google reviews: accurate aggregate score and individually attributed excerpts. */
+.google-reviews{background:#f8f8f4}
+.google-reviews-heading{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,auto);gap:23px;align-items:start}
+.google-reviews-heading .section-heading .eyebrow{color:#0a7285}
+.google-rating-box{border:1px solid var(--line);border-radius:12px;background:#fff;padding:20px 24px;min-width:250px}
+.google-rating-box strong{display:block;font-size:2.55rem;font-weight:800;line-height:1.1;color:#142832;letter-spacing:-.035em}
+.google-rating-box strong span{font-size:1.2rem;color:#5f6b73;font-weight:650;letter-spacing:0}
+.google-rating-box p{font-size:.95rem;font-weight:750;margin:7px 0 2px;color:#223641}
+.google-rating-box small{color:#526069;font-size:.79rem}
+.google-featured-label{font-weight:750;color:#526069;font-size:.9rem;margin:20px 0 12px}
+.google-review-grid{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.google-review-card{display:flex;flex-direction:column;align-items:start;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:24px;margin:0;min-width:0}
+.google-review-stars{font-size:1.16rem;color:#a66d00;font-weight:bold;letter-spacing:.05em;margin-bottom:12px}
+.google-review-card p{font-size:1.01rem;line-height:1.65;margin:0 0 20px;color:#223641}
+.google-review-card cite{font-style:normal;color:#142832;margin:auto 0 5px;font-weight:780}
+.google-review-source{font-size:.8rem;color:#526069}
+.google-review-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.google-review-actions a{text-align:center}
+@media(max-width:900px){.google-reviews-heading{grid-template-columns:1fr}.google-review-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.google-rating-box{min-width:0;max-width:420px}}
+@media(max-width:620px){.google-review-grid{grid-template-columns:1fr}.google-review-actions{flex-direction:column;align-items:stretch}.google-review-card{padding:20px}}
