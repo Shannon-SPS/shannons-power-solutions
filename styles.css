@@ -89,3 +89,6 @@ h1{line-height:.98}h2{line-height:1.08}h3{font-weight:750}
 .rr-final{background:#1d3540;color:white;padding:clamp(35px,5vw,58px) clamp(18px,4vw,52px);display:flex;align-items:center;justify-content:space-between;gap:24px}.rr-final h2{margin-bottom:8px}.rr-final p:last-child{margin-bottom:0}
 @media(max-width:980px){.rr-page .rr-hero,.rr-partners{grid-template-columns:1fr}.rr-process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.rr-hero-photo{max-width:800px}.rr-work-photo{max-width:640px}}
 @media(max-width:620px){.rr-page .rr-hero h1{font-size:clamp(2.5rem,9.5vw,3rem)}.rr-page .rr-hero .hero-actions{margin:22px 0}.rr-quick,.rr-process-grid{grid-template-columns:1fr}.rr-quick>div{padding:15px 8px;border-left:0;border-bottom:1px solid rgba(255,255,255,.15)}.rr-quick>div:last-child{border:0}.rr-final{flex-direction:column;align-items:stretch}.rr-callout-actions,.rr-final-actions{flex-direction:column;align-items:stretch}.rr-process-grid article{padding:20px}}
+
+/* Keep call button aligned with logo on compact headers. */
+@media(max-width:1370px){.site-header>.brand{grid-column:1;grid-row:1}.site-header>.header-call{grid-column:2;grid-row:1}.site-header>.nav{grid-column:1/-1;grid-row:2;min-width:0}.site-header{row-gap:7px}}
