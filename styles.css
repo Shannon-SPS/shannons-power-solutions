@@ -113,3 +113,18 @@ h1{line-height:.98}h2{line-height:1.08}h3{font-weight:750}
 .google-review-actions a{text-align:center}
 @media(max-width:900px){.google-reviews-heading{grid-template-columns:1fr}.google-review-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.google-rating-box{min-width:0;max-width:420px}}
 @media(max-width:620px){.google-review-grid{grid-template-columns:1fr}.google-review-actions{flex-direction:column;align-items:stretch}.google-review-card{padding:20px}}
+
+/* Roofing partner growth: real job portfolio and mobile conversion. */
+.trade-home .trade-hero h1{font-size:clamp(2.55rem,4.5vw,4.65rem);line-height:1.04}
+.trade-home .trade-hero h1 span{display:block;font-size:.67em;line-height:1.12;margin-top:.35em}
+.home-call-link{color:#b9d7d4;align-self:center;padding:10px 0}
+.partner-accent{color:#e4c85e}.partner-hero-note{color:#d1e6e4;font-size:.9rem;font-weight:650}
+.project-gallery{background:#e7eeeb;scroll-margin-top:130px}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:28px}
+.project-card{overflow:hidden;background:#fbfbf8;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);min-width:0}
+.project-card img{width:100%;height:auto;aspect-ratio:1.65;object-fit:cover;display:block}
+.project-copy{padding:clamp(18px,3vw,28px)}.project-copy p:not(.project-meta){color:#526069}
+.project-meta{font-size:.85rem;font-weight:800;color:#426e5a;margin-bottom:10px}
+.partner-review{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:24px;margin-top:22px}
+.mobile-quote-bar{display:none}
+@media(max-width:700px){.project-grid,.partner-review{grid-template-columns:1fr}.trade-home .trade-hero h1{font-size:2.7rem}.trade-home .trade-hero h1 span{font-size:.7em}.has-mobile-quote{padding-bottom:calc(78px + env(safe-area-inset-bottom,0px))}.mobile-quote-bar{position:fixed;bottom:0;left:0;right:0;z-index:20;background:#142832;box-shadow:0 -6px 24px rgba(0,0,0,.18);padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:8px}.mobile-quote-bar .button{width:100%;min-height:48px;padding:8px 10px;text-align:center;font-size:.86rem;line-height:1.15}.has-mobile-quote .site-header{gap:7px 12px}.has-mobile-quote .brand-logo{width:84px;height:49px}.has-mobile-quote .brand-copy{padding-left:8px}.has-mobile-quote .brand-copy strong{font-size:.8rem}.has-mobile-quote .brand-copy small{display:none}.has-mobile-quote .nav{margin-inline:0;padding-inline:0}}
